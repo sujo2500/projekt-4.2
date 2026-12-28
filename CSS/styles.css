@@ -1,0 +1,23 @@
+body {
+    font-family: "Atkinson Hyperlegible", sans-serif;
+}
+
+button, input, select, textarea {
+    font-family: inherit;
+}
+
+.steg span.aktiv {
+  display: inline-block;
+  background-color: #517364;
+  width: 30px;
+  height: 10px;
+  border-radius: 20%;
+}
+
+.steg span.empty {
+  display: inline-block;
+  background-color: #DCE6D9;
+  width: 30px;
+  height: 10px;
+  border-radius: 20%;
+}

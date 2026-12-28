@@ -5,6 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Färdtjänst</title>
+    <link rel="stylesheet" href="/CSS/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
 </head>
 
 <body>
@@ -51,6 +55,7 @@
 
 
 <section>
+    <img src="/images/info.svg" width="25px">
     <h3>Var redo vid entrén</h3>
     <p>Se till att du är redo att åka vid den tid du väljer.</p>
 </section>
@@ -58,14 +63,20 @@
 
 <button><a href="/3-Mina-sidor.html">Till startsidan</a></button>
 <button><a href="7-Granska-resam.html">Ändra bokning</a></button>
-<button>Avboka resan</button>
+<button id="open-btn" type="button" command="show-modal" commandfor="confirm-dialog">Avboka resan</button>
+
+<dialog id="confirm-dialog">
+    <p>är du säker på att du vill avboka resan?</p>
+      <button command="close" commandfor="confirm-dialog" value="cancel">Nej, avbryt</button>
+      <button command="close" commandfor="confirm-dialog" value="confirm">Ja, Avboka</button>
+</dialog>
 
 <footer>
     <nav>
         <ul>
             <li><a href="">Kontakta oss</a></li>
             <li><a href="/0-om-fardtjanst.html">Om Färdtjänst</a></li>
-            <li><a href="">Tillgänglighetsredogörelse</a></li>
+            <li><a href="0-Tillganglighetsredo.html">Tillgänglighetsredogörelse</a></li>
         </ul>
     </nav>
     <a href="3-Mina-sidor.html"><img src="/images/logo.png" alt="fardtjanst-logo"></a>
