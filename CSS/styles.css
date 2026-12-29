@@ -1,10 +1,51 @@
 body {
     font-family: "Atkinson Hyperlegible", sans-serif;
+    margin: 0%;
+    padding: 0px;
 }
 
 button, input, select, textarea {
     font-family: inherit;
 }
+
+header {
+  background-color: #132F2A;
+  display: flex;
+  padding: 4%;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+h1 {
+  flex: auto;
+  margin: 5%;
+  color: white;
+  font-weight: 300;
+  font-size:x-large;
+
+}
+
+header nav ul {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  border: 2px white;
+  padding: 2px;
+  gap: 15px;
+}
+
+header nav a {
+  color: white;
+  border: 1px solid white;
+  margin: auto;
+  padding: 3px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+body {}
 
 .steg span.aktiv {
   display: inline-block;
@@ -21,3 +62,73 @@ button, input, select, textarea {
   height: 10px;
   border-radius: 20%;
 }
+
+
+
+ul.mina-sidor-lista li {
+  display: flex;
+  list-style: none;
+  padding: 1%;
+}
+
+.mina-sidor-lista a {
+  display: flex;
+  background-color: #DFF487;
+  padding: 1%;
+  border: 40%;
+  border-radius: ;
+}
+
+.info {
+  background-color: #E9EFE4;
+  margin: 3%;
+  padding: 3%;
+}
+
+footer {
+  background-color: #E9EFE4;
+  display:flex;
+  justify-content: center;
+  align-items: space-between;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 2%;
+}
+
+footer ul {
+  list-style: none;
+}
+
+footer a {
+  text-decoration: none;
+}
+
+
+/*---log in---*/
+
+.boka-fardresa {
+  margin: 5%;
+  color: #4C625A;
+  font-weight: 500;
+  font-size: 90%;
+}
+
+h2 {
+  margin: 6%;
+}
+
+
+.login a {
+  display: flex;
+  flex-direction: column;
+  margin: 5%;
+  background-color: #DFF487;
+  overflow-wrap: normal;
+  text-decoration: none;
+  padding: 5%;
+  color: #142B28;
+  font-weight: 750;
+  border-radius: 15px;
+}
+
